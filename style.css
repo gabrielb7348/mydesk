@@ -2,7 +2,7 @@
 
 body {
     margin: 0;
-    padding: 6px 20px 6px 170px;
+    padding: 6px 20px;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -11,7 +11,7 @@ body {
     color: #760035;
     font-family: 'Goudy Bookletter 1911', serif;
     text-align: center;
-    padding: 6px 20px 6px 170px;
+    padding: 6px 20px;
 }
 
 header h1,
@@ -139,15 +139,15 @@ figcaption {
 }
 
 #bottom-drawer {
-    top: 162px;
-    left: 17px;
-    width: -300px;
-    height: -185px;
-    padding-top: -30px;
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-bottom: 30px;
 }
 
 #bottom-drawer:hover {
-    transform: translateY(98px);
+    transform: translateY(160px);
 }
 
 
@@ -218,20 +218,3 @@ figcaption {
     font-size: 0.8rem;
     margin-top: 4px;
 }
-
-.song {
-    margin: 8px 0 0;
-}
-
-.song a {
-    display: inline-block;
-    padding: 4px 6px;
-    background: #fffdf8;
-    color: #362307;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 0.8rem;
-}
-
-
-
